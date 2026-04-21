@@ -1,0 +1,25 @@
+# Переменные окружения с паролями
+.env
+.venv
+/Downloads
+/ChromeProfile
+
+# Скомпилированные файлы Python
+__pycache__/
+*.pyc
+
+# Логи
+*.log
+
+# Файлы IDE
+.vscode/
+.idea/
+
+# Файлы данных/БД, если будут локальные копии
+*.sqlite
+*.db
+*.session
+/screenshots
+/musor
+/logs
+banks/*.pem
